@@ -1,1 +1,1 @@
-# leetcode-sync
+# Sync LeetCode with Github automatically
