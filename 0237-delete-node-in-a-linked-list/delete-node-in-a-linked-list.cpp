@@ -9,14 +9,9 @@
 class Solution {
 public:
     void deleteNode(ListNode* node) {
-    ListNode* curr=node;
-    ListNode* prev;
-    while(curr->next)
-    {
-        curr->val=curr->next->val;
-        prev=curr;
-        curr=curr->next;
-    }
-    prev->next=nullptr;
+    ListNode* curr=node->next;
+    node->val=curr->val;
+    node->next=curr->next;
+    delete curr;
     }
 };
